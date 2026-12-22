@@ -1,0 +1,1 @@
+ava-client @ https://github.com/takyon-tech/adb-developers/releases/download/v1.2.1-rc.2/ava_client-1.2.1rc2-py3-none-any.whl --hash=sha256:98e1fcc5b6128d1669aec2cf648ce2f7aebe3526d7bb6a087fd26161378859d5
