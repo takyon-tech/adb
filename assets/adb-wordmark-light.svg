@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 245 54" fill="none">
+  <title>ADB</title>
+  <defs>
+    <linearGradient id="amber" x1="0" x2=".8" y1="0" y2="1">
+      <stop stop-color="#ffbd43"/>
+      <stop offset=".5" stop-color="#ff8900"/>
+      <stop offset="1" stop-color="#ff5700"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#amber)">
+    <path d="M44 46C39 50 33 52 27 52C12 52 1 41 1 27S12 1 27 1C39 1 49 8 55 18C58 24 58 30 56 34C52 32 50 29 47 24C42 16 35 12 27 12C19 12 13 19 13 27S19 40 27 40C31 40 34 39 37 37C39 41 41 44 44 46Z"/>
+    <path d="M50 7C55 3 61 1 68 1C82 1 94 12 94 27S82 52 68 52C56 52 46 45 40 35C37 29 37 23 39 19C43 21 45 24 48 29C53 37 60 41 68 41C76 41 82 34 82 27S76 12 68 12C64 12 61 13 58 15C56 12 53 9 50 7Z"/>
+  </g>
+  <g fill="none" stroke="#18283c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M114 38L131 15Q134 11 137 15L154 38M163 15H184A11.5 11.5 0 0 1 184 38H163"/>
+    <path d="M206 15H234A5.75 5.75 0 0 1 234 26.5H206V38H234A5.75 5.75 0 0 0 234 26.5"/>
+  </g>
+</svg>

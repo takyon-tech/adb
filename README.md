@@ -1,4 +1,9 @@
-<h1><img src="assets/takyon.svg" width="54" align="center" alt=""> ADB</h1>
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/adb-wordmark.svg">
+    <img src="assets/adb-wordmark-light.svg" width="182" alt="ADB">
+  </picture>
+</h1>
 
 **An in-memory columnar database and context engine for analytics and AI agents.**
 
